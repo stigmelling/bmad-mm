@@ -1,7 +1,7 @@
 ---
 title: ""
 template: mm-begrep
-version: 1.2.0
+version: 1.2.1
 label: "Begrep (hva)"
 description: "Begrepsboksen i Mellings metode: definerte og klassifiserte domenebegrep med norsk og engelsk term og alias."
 not_for: "Aktører, mål, regler, hendelser eller systemstøtte (de andre `mm-*`-malene); datamodell eller API-design (Winston)."
@@ -60,7 +60,7 @@ view: never
 <!-- BG-poster for ord domenet bruker som ikke blir egne strukturer i systemet: roller, faser, kategorier, fagord. En linje hver. Press bare når ordet brukes ulikt; da hører det hjemme i Ord med flere betydninger. -->
 
 ## Klassediagram
-<!-- built: diagram: Mermaid classDiagram med alle aggregater og entiteter fra seksjonene over, BG-id som klasse-id og den engelske termen som etikett, relasjoner med navn og multiplisitet, og aggregatgrensene synlige (for eksempel med namespace per aggregat). Bare navn og relasjoner, ingen attributter; verdiobjekter står som tekst under aggregatet, ikke som klasser. Bare begrep og relasjoner som står i postene; en relasjon brukeren ikke har bekreftet, merkes i Åpne spørsmål. -->
+<!-- built: diagram: Mermaid classDiagram med alle aggregater og entiteter fra seksjonene over, BG-id som klasse-id og både norsk og engelsk term som etikett (`Sak / CollectionCase`), relasjoner med navn og multiplisitet, og aggregatgrensene synlige (for eksempel med namespace per aggregat). Bare navn og relasjoner, ingen attributter; verdiobjekter står som tekst under aggregatet, ikke som klasser. Bare begrep og relasjoner som står i postene; en relasjon brukeren ikke har bekreftet, merkes i Åpne spørsmål. -->
 
 ## Åpne spørsmål
 <!-- optional. Uavklarte aggregatgrenser, klassifiseringer og betydninger, hver med BG-id og hvem som kan svare. -->
