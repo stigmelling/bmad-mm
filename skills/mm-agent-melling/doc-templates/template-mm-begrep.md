@@ -1,7 +1,7 @@
 ---
 title: ""
 template: mm-begrep
-version: 1.2.1
+version: 1.2.2
 label: "Begrep (hva)"
 description: "Begrepsboksen i Mellings metode: definerte og klassifiserte domenebegrep med norsk og engelsk term og alias."
 not_for: "Aktører, mål, regler, hendelser eller systemstøtte (de andre `mm-*`-malene); datamodell eller API-design (Winston)."
@@ -35,7 +35,7 @@ view: never
 <!-- done when: Hvert ord som brukes som begrep i de andre boksene, og hvert `[NYTT BEGREP: …]`-merke, har en BG-post (som norsk term eller alias) eller er parkert; hver BG-post har en engelsk term ingen annen post bruker; hvert ord med flere betydninger er delt eller bekreftet entydig; alle aggregater og entiteter står i klassediagrammet; og Winston kan se hvilke begrep som hører til hvilket aggregat uten å spørre. -->
 
 <!-- writing:
-  - Aggregater, Entiteter, Verdiobjekter og Domenebegrep er hver én tabell med kolonnene `| ID | Norsk | Engelsk | Alias og varianter | Definisjon | Merknad |`. Norsk er hovedtermen de andre boksene skriver. Engelsk er termen i entall slik koden skal bruke den, og er unik i dokumentet. Alias og varianter er synonymer, forkortelser, gamle navn og navn fra systemer eller API-er, på begge språk, kommaseparert. Verdiene et begrep kan ha (nærløp og kretsløp for et løpsnivå, OK og Disket for en resultatstatus) er ikke alias: de står i definisjonen. Definisjon er én til to setninger i domenets ord. Merknad tar aggregat- eller entitetstilhørighet (BG-id), `Kilde:` (AK-id, boks eller API) og `Ikke forveksle med:` (BG-id).
+  - Aggregater, Entiteter, Verdiobjekter og Domenebegrep er hver én tabell med kolonnene `| ID | Norsk | Engelsk | Alias og varianter | Definisjon | Merknad |`. Norsk er hovedtermen de andre boksene skriver. Engelsk er termen i entall slik koden skal bruke den, og er unik i dokumentet. Alias og varianter er synonymer, forkortelser, gamle navn og navn fra systemer eller API-er, på begge språk, kommaseparert. Verdiene et begrep kan ha (nærløp og kretsløp for et løpsnivå, OK og Disket for en resultatstatus) er ikke alias: de står i definisjonen. Definisjon er én til to setninger i domenets ord. Merknad tar aggregat- eller entitetstilhørighet (`Hører til BG-1 Sak`), `Kilde:` (aktør med id og navn, boks eller API) og `Ikke forveksle med:` (begrep med id og navn).
   - Et alias som peker på mer enn én post, er et ord med flere betydninger og føres der.
   - Et dokument fra før 1.1.0 med poster som punktliste gjøres om til tabeller ved første oppdatering, med samme id-er; manglende engelsk term foreslås og bekreftes.
   - Definisjoner sier hva tingen er i virksomheten. Ingen felt, datatyper, tabeller eller tilstander; tilstander og livssyklus hører til Hendelser.

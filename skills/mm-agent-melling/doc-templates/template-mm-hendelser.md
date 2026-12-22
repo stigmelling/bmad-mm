@@ -1,7 +1,7 @@
 ---
 title: ""
 template: mm-hendelser
-version: 1.1.0
+version: 1.1.1
 label: "Hendelser og prosess"
 description: "Boksen Hendelser og prosess (når) i Mellings metode: faser, hendelser, livssykluser."
 not_for: "Regler som tjener et mål (`mm-regler`); definisjon av begrep (`mm-begrep`); systemstøtte og scenarier (`mm-systemstotte`)."
@@ -31,7 +31,7 @@ view: never
 
 <!-- writing:
   - Faser, delprosesser, hendelser og livssykluser deler én HE-serie, så regler.md og systemstotte.md kan vise til hvilken som helst av dem.
-  - Hver post viser til aktøren som utløser eller utfører (AK-), begrepene den berører (BG-) og eventuelle regler (RP-); bruk id-ene fra de andre boksene, ikke nye navn.
+  - Hver post viser til aktøren som utløser eller utfører (AK-), begrepene den berører (BG-) og eventuelle regler (RP-); bruk id og navn slik de står i de andre boksene, ikke nye navn.
   - Hendelsene er én tabell med kolonnene `| ID | Hendelse | Engelsk | Utløser | Aktør | Begrep | Delprosess |`. Engelsk er den engelske termen for begrepet hendelsen gjelder, i PascalCase, fulgt av verbet i perfektum (`CompetitorStarted`, `StartListLocked`), og navnet er unikt; bruk engelsk term fra begrep.md, aldri en ny oversettelse av et begrep. Faser og delprosesser har ikke engelsk navn.
   - Et dokument fra før 1.1.0 uten kolonnen Engelsk får den ved første oppdatering, med navn foreslått etter regelen over og bekreftet av brukeren.
   - Fasene som Mermaid flowchart, hver livssyklus som Mermaid stateDiagram-v2 med overgangene merket med hendelsens HE-id.

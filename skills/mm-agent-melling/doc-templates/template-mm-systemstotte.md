@@ -1,7 +1,7 @@
 ---
 title: ""
 template: mm-systemstotte
-version: 1.1.0
+version: 1.1.1
 label: "Systemstøtte (scenarier)"
 description: "Systemstøtte-boksen: hvordan aggregater og entiteter oppstår i systemet, og scenarier som spilles gjennom for å finne hull i de andre boksene."
 not_for: "Selve spesifikasjonen av systemet (PRD, UX, arkitektur via SDD med Sally og Winston); mockups (bmad-agent-ux-designer); prosessbeskrivelser (mm-hendelser)."
@@ -44,7 +44,7 @@ updated: ""
 <!-- En tabell med én rad per aggregat og entitet fra begrep.md (BG-id og norsk term): hvordan den oppstår (hentes fra, registreres av, lages av hendelse, beregnes fra; gjerne flere veier), kilden (AK-id for aktør eller eksternt system, HE-id for hendelsen), hvem som eier sannheten når den finnes flere steder, og hva som skjer når kilden endrer seg etter at den er hentet. Hold det på prinsippnivå: hvilket system og hvilken vei, ikke API-kall eller felter. Hver oppståelsesvei bør spilles gjennom av et scenario; en vei uten scenario eller med uklar eier er et hull. Done when hvert aggregat og hver entitet har en rad eller en linje om hvorfor den ikke oppstår i systemet (for eksempel fordi den bare leses fra et annet system). -->
 
 ## Scenarier
-<!-- Ett `###`-avsnitt per scenario, ledet av id og fet kortnavn. For hvert: utløser og aktør (AK-id), hendelser og prosesser det spiller gjennom (HE-id), regler det griper inn i (RP-id), og mål det påvirker (MH-id), med en linje om hvordan; så diagrammet; så lenke til Sallys mockup når den finnes (et scenario uten mockup er ferdig); så hullene det avdekket, kort, med henvisning til Hull.
+<!-- Ett `###`-avsnitt per scenario, med overskriften `### SC-n — <kortnavn>`; ikke gjenta id og kortnavn som første linje under den. For hvert: utløser og aktør (AK-id), hendelser og prosesser det spiller gjennom (HE-id), regler det griper inn i (RP-id), og mål det påvirker (MH-id), med en linje om hvordan; så diagrammet; så lenke til Sallys mockup når den finnes (et scenario uten mockup er ferdig); så hullene det avdekket, kort, med henvisning til Hull.
 Gå steg for steg gjennom flyten med brukeren. Et scenario som ikke kan knyttes til noe mål, er et funn i seg selv: spør hvem som trenger det, og parker det hvis ingen gjør det.
 Done when hvert scenario har utløser, utfall, diagram og minst én HE- og én MH-id, eller et hull som sier hvorfor den mangler. -->
 
@@ -52,7 +52,7 @@ Done when hvert scenario har utløser, utfall, diagram og minst én HE- og én M
 <!-- built. Alle hull scenariene avdekket, ett per linje: scenarioets SC-id, hva som mangler eller ikke stemmer, og målboksen (aktorer, mal, begrep, regler, hendelser) det hører hjemme i. Et ord som mangler i begrep.md er et hull, ikke bare en `[NYTT BEGREP: …]`-merking. Skriv ikke løsningen inn i målboksen; dette er funn for innboksen. Seksjonen viser bare åpne hull: når hullet er lukket i innboksen, fjernes linjen her, fordi innboksen beholder historikken. -->
 
 ## Rød tråd
-<!-- built. En tabell med én rad per SC-id og kolonner for HE-, RP-, MH- og AK-id-ene den berører, så leseren kan følge tråden fra funksjonalitet opp til mål. Under tabellen: HE- og MH-id-er i scope som ikke er dekket av noe scenario, og oppståelsesveier i Opprinnelse uten scenario. Bygg den fra Scenarier og de andre boksene, ikke fra hukommelsen. -->
+<!-- built. En tabell med én rad per SC-id og kolonner for HE-, RP-, MH- og AK-postene den berører, med id og navn, så leseren kan følge tråden fra funksjonalitet opp til mål. Under tabellen: HE- og MH-id-er i scope som ikke er dekket av noe scenario, og oppståelsesveier i Opprinnelse uten scenario. Bygg den fra Scenarier og de andre boksene, ikke fra hukommelsen. -->
 
 ## Utenfor scope
 <!-- Scenarier som bevisst ikke spilles gjennom, med SC-id beholdt. -->

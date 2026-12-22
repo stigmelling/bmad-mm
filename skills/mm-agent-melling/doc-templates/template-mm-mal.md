@@ -1,7 +1,7 @@
 ---
 title: ""
 template: mm-mal
-version: 1.0.0
+version: 1.0.1
 label: "Mål/hensikt (hvorfor)"
 description: "Mellings metode: hva hver aktør vil oppnå i domenet, og hvordan det måles."
 not_for: "Aktørene selv (mm-aktorer), regler for å nå målene (mm-regler), funksjonalitet (mm-systemstotte)."
@@ -29,7 +29,7 @@ view: never
 <!-- opening: Nevn aktørene fra aktorer.md og be om en fri gjennomgang av hva hver av dem bryr seg om, også de som ikke er prosjektets oppdragsgiver. Finnes ikke aktorer.md, si at Aktører bør komme først, og ta imot målene med foreløpige aktørnavn merket `[NY AKTØR: …]`. -->
 
 <!-- writing:
-  - Hvert mål: `- **MH-n — <kortnavn>** (eier: AK-x): ` hva aktøren vil oppnå, så en linje `Kriterium:` med hvordan måloppnåelse vises. Kriteriet står i målet, så ett MH-id gir både mål og mål-test. Flere mål per aktør er normalt.
+  - Hvert mål: `- **MH-n — <kortnavn>** (eier: AK-x <navn>): ` hva aktøren vil oppnå, så en linje `Kriterium:` med hvordan måloppnåelse vises. Kriteriet står i målet, så ett MH-id gir både mål og mål-test. Flere mål per aktør er normalt.
   - Mål skrives fra aktørens ståsted og uten løsning: ingen funksjoner, skjermer, systemer eller teknologi.
   - Ved oppdatering: endre teksten i et mål heller enn å lage nytt id når meningen er den samme; et mål som får ny mening, får nytt id.
 -->
@@ -44,10 +44,10 @@ view: never
 <!-- Én `###` per aktør (`AK-x — <kortnavn>`, rekkefølge som aktorer.md) med MH-målene under. Kriterium: et tall er best, en merket hypotese holder, «bedre» alene gjør det ikke. Aktører med lite innvirkning: ett mål i én linje. -->
 
 ## Overlapp og konflikter
-<!-- Mål som trekker samme vei på tvers av aktører, og mål som står i motstrid. Tabell med MH-id-ene, type (overlapp eller konflikt) og en linje om hva som kolliderer eller deles. Spør direkte etter motstrid mellom eier/kunde, ansatte/ledelse og myndighet/virksomhet når de finnes i aktorer.md. Avgjør ikke konflikter her; skriv hvem som må avgjøre, og la Regler ta hvordan de håndteres. Tomt er lov, men må sies. -->
+<!-- Mål som trekker samme vei på tvers av aktører, og mål som står i motstrid. Tabell med målene (id og navn), type (overlapp eller konflikt) og en linje om hva som kolliderer eller deles. Spør direkte etter motstrid mellom eier/kunde, ansatte/ledelse og myndighet/virksomhet når de finnes i aktorer.md. Avgjør ikke konflikter her; skriv hvem som må avgjøre, og la Regler ta hvordan de håndteres. Tomt er lov, men må sies. -->
 
 ## Dekning per aktør
-<!-- built: Tabell AK-id → MH-id-er; en aktør uten mål får en grunn (utenfor scope, ukjent, ikke spurt ennå). -->
+<!-- built: Tabell fra aktør til mål, begge med id og navn; en aktør uten mål får en grunn (utenfor scope, ukjent, ikke spurt ennå). -->
 
 ## Åpne spørsmål
 <!-- optional. Det som må avklares med aktører som ikke var til stede, og kriterier som venter på tall. Hvert spørsmål viser til MH- eller AK-id-et det gjelder. -->

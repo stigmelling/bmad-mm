@@ -17,6 +17,14 @@ Alt andre bokser viser til, får en stabil id med fet kortnavn: `- **AK-1 — Lo
 
 En id er stabil fordi andre bokser og innboksen viser til den, og en gjenbrukt id peker stille feil: fortsett over høyeste nummer, gjenbruk aldri, og la en fjernet post beholde id-en sin under `## Utenfor scope`.
 
+En henvisning i tekst, lister og tabeller viser alltid både id og navn, så leseren slipper å slå opp:
+
+- I oppramsinger og tabellceller står navnet rett etter id-en: `HE-46 Innbetaling mottatt, HE-47 Innbetaling fordelt`.
+- I løpende setninger står det ene i parentes: `inkassoforetaket (AK-3)` når navnet er en del av setningen, ellers `RP-30 (Dekningsrekkefølge)`.
+- I diagrammer kan id-en stå alene.
+
+Navnet er kortnavnet eller den norske termen fra boksen som eier posten. Bytter posten navn, rettes navnet i alle boksene som viser til den. Der malene skriver `AK-id`, `HE-…` og lignende om en henvisning, menes id og navn. Et dokument som bare har id-er, får navnene ved neste oppdatering.
+
 ## Funn for en annen boks
 
 Et ord som brukes som begrep, må finnes i `begrep.md`, og skrives alltid med den norske termen, aldri et alias: alias står bare i kolonnen Alias og varianter, slik at hvert begrep har ett navn overalt. Når brukeren og Melling blir enige om hvilken term et ord skal ha, rettes boksen som er åpen med en gang, og aliaset tas med i merket.

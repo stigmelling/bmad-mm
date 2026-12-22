@@ -1,7 +1,7 @@
 ---
 title: ""
 template: mm-regler
-version: 1.0.0
+version: 1.0.1
 label: "Regler og beste praksis"
 description: "Boksen Regler og beste praksis: hvordan aktørenes mål skal nås"
 not_for: "Aktører, mål eller begrep (mm-aktorer, mm-mal, mm-begrep); prosessflyt og livssyklus (mm-hendelser); funksjonalitet (mm-systemstotte)."
@@ -39,13 +39,13 @@ view: never
 # {title}
 
 ## Regler
-<!-- Én post per regel: RP-id, fet kortnavn, regelen på én linje, `tjener: MH-…` og `kilde:` konkurransefortrinn, bransjepraksis, lånt fra annen bransje, lov/forordning (med premissgiverens AK-id) eller hypotese. Ingen prioritet eller eier per regel. Spør om konkurrentenes triks og andre bransjers praksis når brukeren bare har de åpenbare reglene. -->
+<!-- Én post per regel: RP-id, fet kortnavn, regelen på én linje, `tjener: MH-x <navn>` og `kilde:` konkurransefortrinn, bransjepraksis, lånt fra annen bransje, lov/forordning (med premissgiverens AK-id) eller hypotese. Ingen prioritet eller eier per regel. Spør om konkurrentenes triks og andre bransjers praksis når brukeren bare har de åpenbare reglene. -->
 
 ## Integritetsregler
-<!-- include when: Hendelser og prosess finnes, eller brukeren nevner regler som holder en delprosess eller aktivitet konsistent uten å tjene et overordnet mål. Samme form som Regler, men med `tjener: HE-…`. Ikke press på mål her; press på hva som går i stykker i delprosessen om regelen brytes. -->
+<!-- include when: Hendelser og prosess finnes, eller brukeren nevner regler som holder en delprosess eller aktivitet konsistent uten å tjene et overordnet mål. Samme form som Regler, men med `tjener: HE-x <navn>`. Ikke press på mål her; press på hva som går i stykker i delprosessen om regelen brytes. -->
 
 ## Dekning
-<!-- built: Mermaid-diagram eller tabell fra hvert MH-id i scope til regel-id-ene som tjener det, satt sammen etter at Regler er avklart. Et mål uten regler vises som et hull og gir et åpent spørsmål. -->
+<!-- built: Mermaid-diagram eller tabell fra hvert mål i scope til reglene som tjener det, i tabell med id og navn, satt sammen etter at Regler er avklart. Et mål uten regler vises som et hull og gir et åpent spørsmål. -->
 
 ## Åpne spørsmål
 <!-- optional. Unnskyldninger som ikke er avklart ennå, mål uten regler, lover der virkningen er ukjent, og hypoteser som må prøves, hver med hvem som kan svare. -->
