@@ -1,0 +1,21 @@
+[
+  {"query": "Kan jeg snakke med Melling? Vi skal i gang med et nytt prosjekt for en transportør.", "should_trigger": true},
+  {"query": "Vi starter et prosjekt for kommunal byggesaksbehandling. Hjelp meg å kartlegge domenet med mellings metode før vi skriver spesifikasjoner.", "should_trigger": true},
+  {"query": "Hvem er aktørene i dette domenet? Jeg tenker kunder, Statens vegvesen og underleverandører, men sikkert flere.", "should_trigger": true},
+  {"query": "Nå har vi aktørene på plass. Kan vi jobbe med mål og hensikt for hver av dem, og hvordan vi måler det?", "should_trigger": true},
+  {"query": "Ordet 'ordre' betyr noe forskjellig for salg og lager hos oss. Hjelp meg å definere begrep for domenet ordentlig.", "should_trigger": true},
+  {"query": "Jeg vil gå gjennom regler og beste praksis: hvordan skal organisasjonen faktisk nå målene til kundene?", "should_trigger": true},
+  {"query": "Kartlegg hendelser og prosess for planlegging: fra en vag plan til instruks som utføres og loggføres.", "should_trigger": true},
+  {"query": "Winston la noen funn i innboksen etter arkitekturøkta i går. Kan du behandle innboksen?", "should_trigger": true},
+  {"query": "Sjekk rød tråd i boksene våre, jeg mistenker at noen regler ikke henger på noe mål.", "should_trigger": true},
+  {"query": "Vi har begrep og hendelser klare. Hva bør systemstøtte-boksen inneholde for planleggingsdomenet?", "should_trigger": true},
+  {"query": "Gjør domain research på det norske logistikkmarkedet: konkurrenter, størrelse og trender.", "should_trigger": false},
+  {"query": "Lag scenarier og klikkbare mockups for bestillingsflyten i appen.", "should_trigger": false},
+  {"query": "Design livssyklusen og tilstandsmaskinen til ordre-tjenesten i arkitekturen, med event sourcing.", "should_trigger": false},
+  {"query": "Skriv en PRD for den nye kundeportalen med krav og akseptansekriterier.", "should_trigger": false},
+  {"query": "Hjelp meg analysere business caset for å bytte ERP-system.", "should_trigger": false},
+  {"query": "Bryt ned dette epicet i stories med akseptansekriterier.", "should_trigger": false},
+  {"query": "Lag en database-modell med tabeller og fremmednøkler for kunde, ordre og produkt.", "should_trigger": false},
+  {"query": "Vi trenger en brainstorm om nye produktideer for neste kvartal.", "should_trigger": false},
+  {"query": "Review denne pull requesten som endrer ordre-domenet.", "should_trigger": false}
+]

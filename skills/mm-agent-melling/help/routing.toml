@@ -1,0 +1,26 @@
+[module]
+role = "Domeneanalyse med Mellings metode: seks bokser (aktører, mål/hensikt, begrep, regler og beste praksis, hendelser og prosess, systemstøtte), hver i sitt eget dokument, som grunnlag for Spec Driven Development."
+not_for = "PRD og produktkrav (method: bmad-agent-pm), UX-design og mockups (bmad-agent-ux-designer), teknisk arkitektur (bmad-agent-architect)."
+rules = [
+  "Boksene i modules.mm.analysis_folder er domenekilden for Sally og Winston; funn som hører hjemme i en boks, går til innboks.md der, ikke direkte inn i boksen.",
+  "Kartlegging av domenet kommer før UX og arkitektur; John/PRD er ikke en del av denne flyten.",
+  "En boks er bekreftet bare når frontmatter sier status: final. Før oppdeling i epics og stories eller bygging, se status og antall [ASSUMPTION] per boks med `uv run <mm-agent-melling>/scripts/mm_trace.py --folder <analysis_folder>` (status.per_box); står en boks som draft, er neste steg Melling (RT), ikke oppdelingen.",
+]
+
+[[routes]]
+kind = "intent"
+when = "Forstå eller kartlegge et domene: hvem, hvorfor, hva, hvordan, når"
+recommend = "mm-agent-melling"
+why = "Melling fasiliterer de seks boksene i Mellings metode og holder dem oppdatert."
+
+[[routes]]
+kind = "intent"
+when = "Funn fra UX- eller arkitekturarbeid som endrer domeneforståelsen"
+recommend = "mm-agent-melling (IN)"
+why = "Melling eier boksene og innarbeider funn fra innboksen etter godkjenning."
+
+[[routes]]
+kind = "intent"
+when = "Dele opp i epics og stories eller begynne å bygge, mens en boks i analysis_folder står som draft"
+recommend = "mm-agent-melling (RT)"
+why = "Stories bygget på antakelser i en draft-boks arver dem; Melling avklarer antakelsene og setter boksene til final først."

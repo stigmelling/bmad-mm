@@ -1,0 +1,35 @@
+# Both tables in one file: this folder is the mm module and its one skill.
+
+[bmod]
+code = "mm"
+version = "0.1.1"
+update_source = "github:stigmelling/bmad-mm/skills"
+required_skills = [
+  { skill = "bmad", version = "7.2.0", source = "github:bmad-code-org/BMAD-METHOD/skills/core-tools" },
+  { skill = "bmad-facilitate", version = "7.2.0", source = "github:bmad-code-org/BMAD-METHOD/skills/core-tools" },
+]
+recommended_skills = [
+  { skill = "bmad-agent-ux-designer", source = "github:bmad-code-org/BMAD-METHOD/skills/method" },
+  { skill = "bmad-agent-architect", source = "github:bmad-code-org/BMAD-METHOD/skills/method" },
+  { skill = "bmad-customize", source = "github:bmad-code-org/BMAD-METHOD/skills/core-tools" },
+]
+pre_install_message = ""
+post_install_message = '''
+Melling er installert: domeneanalyse med Mellings metode, én boks per dokument.
+Be om Melling for å starte med aktører og mål, eller kjør `bmad-customize` for å koble Sally og Winston til innboksen.
+'''
+
+# Asked by `bmad setup` in this order. The skill reads each answer as modules.mm.<key>.
+[[bmod.config_questions]]
+key = "analysis_folder"
+prompt = "Hvor skal Mellings seks bokser og innboksen ligge?"
+default = "{project-root}/_bmad-output/mellings-metode"
+
+# Empty on purpose: the record is in this file, so the module's one skill is this folder.
+[skill]
+
+# Compact Turn-1 help metadata read by bmad knowledge.py --digest.
+[skill.help]
+phase = "analyze"
+when = "Forstå et domene før spesifikasjon: aktører, mål, begrep, regler, hendelser og systemstøtte etter Mellings metode."
+not_when = "PRD eller produktkrav (bmad-agent-pm); UX-design (bmad-agent-ux-designer); teknisk arkitektur (bmad-agent-architect)."
